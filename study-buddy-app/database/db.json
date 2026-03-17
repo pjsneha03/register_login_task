@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "id": "c5b0",
+      "email": "pjsneha19@gmail.com",
+      "password": "1234"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "05fe",
+      "subject": "math",
+      "time": "2026-01-20T16:00",
+      "studentId": "c5b0",
+      "studentEmail": "pjsneha19@gmail.com"
+    }
+  ]
+}
